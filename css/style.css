@@ -1,0 +1,29 @@
+h1{
+    color:red;
+}
+
+#primer{
+    color: green;
+}
+
+.segundo{
+    color: blue;
+}
+
+
+body{
+    background-image: url("../assets/fondo.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.btn-res{
+    background-color:black;
+    color:white;
+}
+
+.btn-res:hover{
+    background-color: white;
+    color:black;
+    cursor:help;
+}
